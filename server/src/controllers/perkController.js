@@ -73,7 +73,7 @@ export async function updatePerk(req, res, next) {
   try {
     // allowed fields for update
     const allowed = ['title', 'description', 'category', 'discountPercent', 'merchant'];
-
+    
     // build a Joi schema where every field is optional (used for partial updates)
     const updateSchema = Joi.object({
       title: Joi.string().min(2),
